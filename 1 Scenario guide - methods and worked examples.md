@@ -169,6 +169,8 @@ logsrv (192.168.10.10) loads only `imtcp` port 514 and has `$AllowedSender TCP, 
 
 syslog-ng is an alternative syslog daemon with a C-like config (**/etc/syslog-ng/syslog-ng.conf**, first line `@version: …`, statements end with `;`, everything case-sensitive).
 
+**Why `@version` matters:** it tells syslog-ng which version's config syntax and defaults the file is written for, so it must be the first line of syslog-ng.conf. Without it, syslog-ng assumes an old 2.x config and runs in compatibility mode with warnings; if it is older than the installed syslog-ng, syslog-ng warns and may keep the old default behaviour. Versioned configs were introduced in syslog-ng 3.0. Files pulled in with `@include` are snippets and must not contain their own `@version`: they follow the main file's version. Don't confuse it with the `1` after the PRI in an RFC 5424 message, which is the syslog protocol version.
+
 ### How it works
 
 The model is **source → filter → destination, wired together by `log { }` statements**. Sources, filters and destinations do nothing on their own; only a `log` statement connects them.

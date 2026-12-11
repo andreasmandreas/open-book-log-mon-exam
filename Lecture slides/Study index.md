@@ -2,9 +2,9 @@
 
 ## Study guide (Claude Doc, three tabs)
 
-- [Study guide (v3)](https://claude.ai/artifact/TJm6r5kbzk3R21HVV87HYC) – current version, organised by exam scenario type. Each section: how it works, what goes wrong, a worked scenario. Sections: syslog basics, rsyslog, syslog-ng, Linux logs and journald, grep/awk tracing, NTP and timestamps, Fluentd/Loki/Prometheus/Grafana, SNMP/NetFlow/packet capture, correlation, statistics, log security, Windows and iptables, practice scenarios with answers, tool-name appendix.
-- [Version 2 (with playbook)](https://claude.ai/artifact/TJm6r5kbzk3R21HVV87HYC#c98097c1-a3e0) – the detailed fact reference (all 15 topic sections) plus the scenario playbook, the solved sample questions and extra practice. Best for Ctrl+F.
-- [Original version (v1)](https://claude.ai/artifact/TJm6r5kbzk3R21HVV87HYC#62c24445-85d2) – the first detailed fact reference: ports, facilities, config syntax, event IDs, tools, standards, recognise-the-example cheat sheet, 20 practice questions.
+- [Scenario guide – methods and worked examples](https://claude.ai/artifact/TJm6r5kbzk3R21HVV87HYC) – current version, organised by exam scenario type. Each section: how it works, what goes wrong, a worked scenario. Sections: syslog basics, rsyslog, syslog-ng, Linux logs and journald, grep/awk tracing, NTP and timestamps, Fluentd/Loki/Prometheus/Grafana, SNMP/NetFlow/packet capture, correlation, statistics, log security, Windows and iptables, practice scenarios with answers, tool-name appendix.
+- [Full reference + scenario playbook](https://claude.ai/artifact/TJm6r5kbzk3R21HVV87HYC#c98097c1-a3e0) – the detailed fact reference (all 15 topic sections) plus the scenario playbook (a method and worked example per question type) and extra practice. Best for Ctrl+F.
+- [Full reference – facts and syntax](https://claude.ai/artifact/TJm6r5kbzk3R21HVV87HYC#62c24445-85d2) – the first detailed fact reference: ports, facilities, config syntax, event IDs, tools, standards, recognise-the-example cheat sheet, 20 practice questions.
 
 ## Lecture slides
 

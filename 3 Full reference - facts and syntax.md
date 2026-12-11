@@ -455,6 +455,8 @@ Alternative to rsyslog for **centralised and trusted** logging: TCP and TLS tran
 
 Main config: **syslog-ng.conf**. Syntax is **C-like**, everything is **case-sensitive**, statements end with **`;`**, `-` and `_` are interchangeable, and the **first line must be `@version: 3.36`** (without it syslog-ng assumes a 2.x config). `@include "file"` pulls in snippets (no @version in them), `@module name` / `@requires name` load modules. List modules: `syslog-ng --version`; describe them: `syslog-ng --module-registry`. Validate config: `syslog-ng -s` (syntax only).
 
+**Why `@version` matters:** it tells syslog-ng which version's config syntax and defaults the file is written for, so it must be the first line of syslog-ng.conf. Without it, syslog-ng assumes an old 2.x config and runs in compatibility mode with warnings; if it is older than the installed syslog-ng, syslog-ng warns and may keep the old default behaviour. Versioned configs were introduced in syslog-ng 3.0. Files pulled in with `@include` are snippets and must not contain their own `@version`: they follow the main file's version. Don't confuse it with the `1` after the PRI in an RFC 5424 message, which is the syslog protocol version.
+
 **The model: source → (filter / parser / rewrite) → destination, wired together by a log path.** Sources and destinations are independent objects; only the `log {}` statement connects them.
 
 ```
